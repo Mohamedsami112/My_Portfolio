@@ -38,7 +38,7 @@ export default function About() {
           Hi, I am Mohamed Sami, a Computer Science graduate from Modern Academy, Class of 2025, with hands-on experience in data analysis. I am seeking to apply my technical and analytical skills in a data analysis role to support data-driven decision making.
         </p>
         <motion.a
-          href="/Mohamed_Sami_CV_Updated1.pdf"
+          href="/Mohamed Samy - Data Engineer.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="px-6 py-3 bg-slate-400 hover:bg-slate-100 hover:border border-slate-400 dark:bg-slate-950 dark:hover:border dark:hover:bg-slate-800 dark:border-slate-400  font-bold rounded-xl shadow-lg"
